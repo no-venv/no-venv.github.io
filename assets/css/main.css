@@ -248,6 +248,10 @@ nb {
     display: block;
 }
 
+#blog:checked~#blog_view{
+    display: block;
+}
+
 #back_button {
     display: none;
 }
