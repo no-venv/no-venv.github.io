@@ -3,13 +3,13 @@ https://lospec.com/palette-list/golden-haze */
 .site-theme {
     /* e63946 */
     /* FFF2EA */
-    --primary: #ff510020;
-    --secondary: #ff5100;
+    --primary: ##32313b20;
+    --secondary: #5dc190;
     --text: #ffffff;
     --text-alt: #000000;
     --background: #21181b;
-    --color7: #ff5100;
-    --color8: #ff5100;
+    --color7: #5dc190;
+    --color8: #5dc190;
     .flickr-embed {
         background-color: var(--white) !important;
         border: var(--white);
